@@ -23,6 +23,45 @@ will be created with a potentially large number of files, which can become unwie
 ./lczero -w weights_useless.txt.gz --supervise my_pgn_file.pgn
 ```
 4. Clean up the mess and edit your pgn file when it dumps core because of some minor pgn issue.
-5. Finally you get a clean run. You should have a directory called `supervise-my_pgn_file` with files of the form `training.XXXXX.gz` where the X's are digits (there could be 1 or a dozen digits, depending on home many games you had). There should be one file for each game in your pgn.
+5. Finally you get a clean run. You should have a directory called `supervise-my_pgn_file` with files of the form `training.XXXXX.gz` where the X's are digits (there could be 1 or a dozen digits, depending on how many games you had). There should be one file for each game in your pgn.
 6. If you've converted several pgn's, put all the various "supervise" directory in a common subdirectory. This will make it easier to process them in the training step.
-7. Edit a config file.
+7. Determine how many "chunks" you have in the subdir by running `find subdir -type f | wc -l`. Let's assume we have 901265 chunks.
+8. In your `lczero-training` directory. Change directory to the tf subdir. There should be a "config" subdirectory. Let's copy the example config file and make it work for us.
+```
+%YAML 1.2
+---
+name: 'kb1-64x6'                       # ideally no spaces
+gpu: 0                                 # gpu id to process on
+
+dataset: 
+  num_chunks: 100000                   # newest nof chunks to parse
+  train_ratio: 0.90                    # trainingset ratio
+  # For separated test and train data.
+  input_train: '/path/to/chunks/*/draw/' # supports glob
+  input_test: '/path/to/chunks/*/draw/'  # supports glob
+  # For a one-shot run with all data in one directory.
+  # input: '/path/to/chunks/*/draw/'
+
+training:
+    batch_size: 2048                   # training batch
+    test_steps: 2000                   # eval test set values after this many steps
+    train_avg_report_steps: 200        # training reports its average values after this many steps.
+    total_steps: 140000                # terminate after these steps
+    # checkpoint_steps: 10000          # optional frequency for checkpointing before finish
+    shuffle_size: 524288               # size of the shuffle buffer
+    lr_values:                         # list of learning rates
+        - 0.02
+        - 0.002
+        - 0.0005
+    lr_boundaries:                     # list of boundaries
+        - 100000
+        - 130000
+    policy_loss_weight: 1.0            # weight of policy loss
+    value_loss_weight: 1.0             # weight of value loss
+    path: '/path/to/store/networks'    # network storage dir
+
+model:
+  filters: 64
+  residual_blocks: 6
+...
+```
