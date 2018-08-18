@@ -30,17 +30,17 @@ will be created with a potentially large number of files, which can become unwie
 ```
 %YAML 1.2
 ---
-name: 'kb1-64x6'                       # ideally no spaces
+name: 'my-first-net-64x6'                       # ideally no spaces
 gpu: 0                                 # gpu id to process on
 
 dataset: 
-  num_chunks: 100000                   # newest nof chunks to parse
+  num_chunks: 901265                   # newest nof chunks to parse
   train_ratio: 0.90                    # trainingset ratio
   # For separated test and train data.
-  input_train: '/path/to/chunks/*/draw/' # supports glob
-  input_test: '/path/to/chunks/*/draw/'  # supports glob
+  #input_train: '/path/to/chunks/*/draw/' # supports glob
+  #input_test: '/path/to/chunks/*/draw/'  # supports glob
   # For a one-shot run with all data in one directory.
-  # input: '/path/to/chunks/*/draw/'
+  input: '/subdir/supervise-*/'
 
 training:
     batch_size: 2048                   # training batch
@@ -65,3 +65,11 @@ model:
   residual_blocks: 6
 ...
 ```
+You may have to fiddle with some of the LR or batch sizes depending on your GPU and the directory specifics are also up to you.
+9. Run the training. This will take a long time. Maybe you can reduce the number of steps in the config file to check things out at first. From the tf dir, run the following.
+```
+./train.py --cfg configs/my-first-net.yaml --output my-first-net.txt
+```
+10. After churning through a number of steps, it should barf out a network weights file, which you can then use with lc0.
+
+Simple, no?
