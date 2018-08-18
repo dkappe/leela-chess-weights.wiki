@@ -66,6 +66,7 @@ model:
 ...
 ```
 You may have to fiddle with some of the LR or batch sizes depending on your GPU and the directory specifics are also up to you.
+
 9. Run the training. This will take a long time. Maybe you can reduce the number of steps in the config file to check things out at first. From the tf dir, run the following.
 ```
 ./train.py --cfg configs/my-first-net.yaml --output my-first-net.txt
