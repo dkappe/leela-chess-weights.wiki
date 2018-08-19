@@ -1,4 +1,4 @@
-[Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/ender-4)
+[Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/ender5)
 
 The Ender net (64x6) was initially trained on ~400k semirandom 6, 5, 4, 3 man positions with perfect playouts by sf9tb. This lead to mediocre play.
 
