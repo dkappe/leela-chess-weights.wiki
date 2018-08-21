@@ -2,6 +2,8 @@
 
 After reading this article, you should be able to take a collection of PGN's and train a net using [lczero-training](https://github.com/LeelaChessZero/lczero-training).
 
+Thanks to TomekJ for some additional [Windows flavor.](https://github.com/dkappe/leela-chess-weights/wiki/Leela-Chess-Zero-supervised-learning---easy-start-for-Windows-users)
+
 ## Getting Ready
 
 [Note: this article assumes you are using Linux. Performing the same on Windows is possible, but as I don't use Windows, documenting the details will have to be left to someone else.]
