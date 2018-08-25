@@ -1,1 +1,1 @@
-My new (old) blog is at [lczero.libertymedia.org](https://lczero.libertymedia.org/)
+My new (old) blog is at [lczero.libertymedia.io](https://lczero.libertymedia.io/)
