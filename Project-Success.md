@@ -7,6 +7,7 @@ I chose to simulate this by fixing the nodes per move at multiples of 80k (with 
 1. The 1 second simulation (80k vs 70m) had a record of +0-8=2. Not so good. [study](https://lichess.org/study/rPUD5mZ6)
 2. The 2 second simulation (160k vs 140m) had a record of +1-0=10 (I had a disk unmount problem, so had to restart and got an extra game). [study](https://lichess.org/study/MbQuCmQb)
 3. The 4 second simulation (320k vs 280m) had a record of +3-0=7. [study](https://lichess.org/study/YT4nvKYD)
+4. The 8 second simulation by @hanse had a record of +3-1=6. [study](https://lichess.org/study/KY8FZRiz)
 
 I think we're there. I think if we ran the sf8 vs leela match on 60s/move a0 equivalent conditions, we would win by similar margins as a0. If anyone has some monster hardware, you're welcome to run longer simulations
 
