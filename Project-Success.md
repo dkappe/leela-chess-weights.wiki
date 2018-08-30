@@ -2,7 +2,7 @@
 
 So, the goal of the project was to reproduce a0 and beat stockfish. Specifically SF8 and at similar search sizes as a0 and sf8.
 
-I chose to simulate this by fixing the nodes per move at multiples of 80k for Leela and 70m for SF8. I used net 11077, because it was the most recent when I started. I used no openings or egtb.
+I chose to simulate this by fixing the nodes per move at multiples of 80k (with smart pruning off) for Leela and 70m for SF8. I used net 11077, because it was the most recent when I started. I used no openings or egtb.
 
 1. The 1 second simulation (80k vs 70m) had a record of +0-8=2. Not so good. [study](https://lichess.org/study/rPUD5mZ6)
 2. The 2 second simulation (160k vs 140m) had a record of +1-0=10 (I had a disk unmount problem, so had to restart and got an extra game). [study](https://lichess.org/study/MbQuCmQb)
