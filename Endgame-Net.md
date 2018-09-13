@@ -9,6 +9,23 @@ The command line for the self plays is
 ./lc0.ender selfplay --training --games=20000 -w ender-latest.txt.gz --visits=800 --cpuct=5.0 --resign-percentage=0
 ```
 
+## Latest Training
+
+It’s changed a bit. I am using temp=1 in self play from 20k randomized 12 man epd’s
+I use noise for adversarial play with sf9tb. The nodes there are 350k for sf and 1600 for lc0.
+
+I feed 2 adversarial batches for every 1 self play batch.
+
+I’m going to play a 100 12 man epd match, with colors reversed, against 11258.
+
+```
+T11258 - 5 sec, 2 thr, no prune
+Success rate: 53.69% (80/149)
+Ender 38 - 5 sec, 2 thr, no prune
+Success rate: 62.42% (93/149)
+```
+Based on my most recent test suite run, I am hopeful.
+
 ## History
 
 The Ender net (64x6) was initially trained on ~400k semirandom 6, 5, 4, 3 man positions with perfect playouts by sf9tb. This lead to mediocre play.
