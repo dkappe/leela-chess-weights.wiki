@@ -30,12 +30,16 @@ I used a recent net -- ID356 -- for the test. Openings were randomly selected 10
 ![Advice](https://raw.githubusercontent.com/dkappe/leela-chess-weights/master/blunder.png)
 
 - The opponents are on the bottom axis.
-- Each colored bar represents a different centipawn window -- 80, 200, 300.
+- Each colored bar represents a different centipawn window -- 80, 200, 300 -- except the first, where no adviser was used.
 - The adviser was Cheng4, except in the case of the last run, where sf9 was the adviser.
+- The chart shows the winrate, not Elo.
 
 Some initial observations:
 
-1. 
+1. The adviser had a small but noticeable positive effect, with one exception.
+2. An 80 cp window was most positive. The 200 and 300 windows effect was somewhat less pronounced.
+3. The strength of the adviser engine was important. Cheng4 didn't help nearly as much against the much stronger Komodo 12 and in fact performed worse than Leela with no advisor at 80 cp. Sf9 at 80 cp made the most difference.
+4. Against a weaker engine, like Senpai, the effect was more pronounced.
 
 ### The Details
 
@@ -54,3 +58,4 @@ This is a later run with the centipawn window set to 300. Most of the overruling
 - Too small of a window, and you kill Leela's style. Too big, and you might not catch blunders (see previous point).
 - How can an AB engine distinguish between a blunder and a patented Leela positional sacrifice?
 - Without using AB data in the MCTS, having an AB engine blundercheck Leela is of limited use.
+- You can't just use any old engine to provide advice on tactical blunders. It will try to give advice on any position that moves the needle, not just on ones with material loss. So the strength of the engine is crucial.
