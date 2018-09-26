@@ -36,10 +36,9 @@ I used a recent net -- ID356 -- for the test. Openings were randomly selected 10
 
 Some initial observations:
 
-1. The adviser had a small but noticeable positive effect, with one exception.
+1. The adviser had a small but noticeable positive effect, with a few exception.
 2. An 80 cp window was most positive. The 200 and 300 windows effect was somewhat less pronounced.
 3. The strength of the adviser engine was important. Cheng4 didn't help nearly as much against the much stronger Komodo 12 and in fact performed worse than Leela with no advisor at 80 cp. Sf9 at 80 cp made the most difference.
-4. Against a weaker engine, like Senpai, the effect was more pronounced.
 
 ### The Details
 
