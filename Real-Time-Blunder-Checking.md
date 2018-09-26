@@ -28,3 +28,14 @@ I used a recent net -- ID356 -- for the test. Openings were randomly selected 10
 ### The Results
 
 ![Advice](https://raw.githubusercontent.com/dkappe/leela-chess-weights/master/blunder.png)
+
+### The Details
+
+I decided to dig into the details of the advice. Here is a representative sample of advice:
+
+```
+Started game 16 of 20 (komodo12 vs ChengT10175)
+4642869 <ChengT10175(0): info string override move c2b1(-14305) with c2b2(-898) at ply 108 (8/2Q5/8/pq1r4/8/2R4P/P1k2PPK/8 b - - 0 54)
+4667078 <ChengT10175(0): info string override move d4a4(-14183) with b3c4(-2414) at ply 120 (8/8/8/Q7/3r2P1/1k5P/5P1K/8 b - g3 0 60)
+4675279 <ChengT10175(0): info string override move c4c5(-15065) with c4d3(-14256) at ply 124 (8/8/8/3r2P1/Q1k5/7P/5P1K/8 b - - 2 62)
+```
