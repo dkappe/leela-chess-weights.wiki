@@ -29,6 +29,14 @@ I used a recent net -- ID356 -- for the test. Openings were randomly selected 10
 
 ![Advice](https://raw.githubusercontent.com/dkappe/leela-chess-weights/master/blunder.png)
 
+- The opponents are on the bottom axis.
+- Each colored bar represents a different centipawn window -- 80, 200, 300.
+- The adviser was Cheng4, except in the case of the last run, where sf9 was the adviser.
+
+Some initial observations:
+
+1. 
+
 ### The Details
 
 I decided to dig into the details of the advice. Here is a representative sample of advice:
@@ -39,3 +47,10 @@ Started game 16 of 20 (komodo12 vs ChengT10175)
 4667078 <ChengT10175(0): info string override move d4a4(-14183) with b3c4(-2414) at ply 120 (8/8/8/Q7/3r2P1/1k5P/5P1K/8 b - g3 0 60)
 4675279 <ChengT10175(0): info string override move c4c5(-15065) with c4d3(-14256) at ply 124 (8/8/8/3r2P1/Q1k5/7P/5P1K/8 b - - 2 62)
 ```
+This is a later run with the centipawn window set to 300. Most of the overruling was either slowing down mate or speeding it up (if Leela was winning). There were very few cases where a blunder was overruled. This held for many thousands of games for both the "blunder" prone 192x15 generation of nets, and the later Test10 nets.
+
+## Conclusions
+- Leela really doesn't blunder that often.
+- Too small of a window, and you kill Leela's style. Too big, and you might not catch blunders (see previous point).
+- How can an AB engine distinguish between a blunder and a patented Leela positional sacrifice?
+- Without using AB data in the MCTS, having an AB engine blundercheck Leela is of limited use.
