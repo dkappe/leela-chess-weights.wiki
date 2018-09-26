@@ -14,7 +14,15 @@ Having decided on an approach, I wrote a uci golang wrapper, called Advice, that
 
 ### The Test
 
-The TC was fairly fast: 0.25 sec per move. This was the TC I had been using for my tracking gauntlet. At the time, Leela was between Gull and Cheng (stronger than Cheng, weaker than Gull). Komodo was much stronger Senpai was a bit weaker.
+The TC was fairly fast: 0.25 sec per move. This was the TC I had been using for my tracking gauntlet.
 
-I used a recent net: ID
+1. Komodo 12
+2. Gull 3
+3. Cheng4
+4. Senpai
+
+At the time, Leela was between Gull and Cheng (stronger than Cheng, weaker than Gull). Komodo was much stronger Senpai was a bit weaker.
+
+I used a recent net -- ID356 -- for the test. Openings were randomly selected 10 ply from ProDeo-3100, played twice with colors reversed.
+
 ![Advice](https://raw.githubusercontent.com/dkappe/leela-chess-weights/master/blunder.png)
