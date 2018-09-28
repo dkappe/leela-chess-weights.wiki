@@ -11,6 +11,6 @@ I chose to simulate this by fixing the nodes per move at multiples of 80k (with 
 
 I think we're there. I think if we ran the sf8 vs leela match on 60s/move a0 equivalent conditions, we would win by similar margins as a0. If anyone has some monster hardware, you're welcome to run longer simulations
 
-As of this time, I consider this project a success. You can an analysis of an absolutely stunning game from the 4 second simulation [here](https://youtu.be/xu037yCWKDc).
+As of this time, I consider this project a success. You can see an analysis of an absolutely stunning game from the 4 second simulation [here](https://youtu.be/xu037yCWKDc).
 
 Congratulations to team and contributors. On to bigger things.
