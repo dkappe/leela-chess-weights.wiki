@@ -10,8 +10,12 @@ Elo difference: 35.74 +/- 25.22
 
 ## First Training
 
-Before self play
+Before self play, I decided to train 9149 against the last 2M+ self-play games of the test10 20b series. Where we started;
 
 ```
 step 1, policy=4.08991 training accuracy=18.8888%, mse=0.24071
 ```
+
+and where we ended:
+
+
