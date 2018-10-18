@@ -2,6 +2,18 @@
 
 ## Latest News
 
+I’ve moved over mostly to self-play. The high water mark was Ender 52 so far. In a 0.25s per move match from 200 12 man epd’s, we get:
+
+```
+Score of stockfishTB vs Ender52: 146 - 101 - 153  [0.556] 400
+Elo difference: 39.25 +/- 26.84
+Score of stockfishTB vs 11258: 157 - 88 - 155  [0.586] 400
+Elo difference: 60.54 +/- 26.81
+```
+
+Hopefully we can improve some more.
+
+## The EPD News
 I've modified lc0 to take a file of epd's as starting positions. I'm now feeding it the same data as the adversarial play against sf9tb and alternating training on 20k batches of games. A 64x6 net really breezes through 20k endgame positions.
 
 The command line for the self plays is
