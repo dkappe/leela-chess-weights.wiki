@@ -2,7 +2,7 @@
 
 ## Latest News
 
-I’ve moved over mostly to self-play. The high water mark was Ender 52 so far. In a 0.25s per move match from 200 12 man epd’s, we get:
+I’ve moved over mostly to self-play with 14 man epd’s. The high water mark was Ender 52 so far. In a 0.25s per move match from 200 12 man epd’s, we get:
 
 ```
 Score of stockfishTB vs Ender52: 146 - 101 - 153  [0.556] 400
