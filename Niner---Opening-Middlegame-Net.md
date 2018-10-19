@@ -13,9 +13,12 @@ Elo difference: 35.74 +/- 25.22
 Before self play, I decided to train 9149 against the last 2M+ self-play games of the test10 20b series. But the result was pretty bad. I decided to mix 20k test10 chunks with 20k self-play games from niner.
 
 ```
-bender.egtb selfplay --training --games=20000 -w ~/data/chess/niner/niner-latest.txt.gz \
- --visits=800 --cpuct=3.2 --syzygy-paths=/home/dkappe/data/chess/egtb --parallelism=8 \
---temperature=1 --tempdecay-moves=15 --resign-playthrough=10 --resign-percentage=10
+bender.egtb selfplay --training --games=20000 \
+-w ~/data/chess/niner/niner-latest.txt.gz \
+ --visits=800 --cpuct=3.2 \
+--syzygy-paths=/home/dkappe/data/chess/egtb --parallelism=8 \
+--temperature=1 --tempdecay-moves=15 \
+--resign-playthrough=10 --resign-percentage=10
 ```
 
 The last known learning rate from the test 9 series was 0.001. I decided to go with 0.0001.
