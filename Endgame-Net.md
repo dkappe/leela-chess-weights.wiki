@@ -2,11 +2,15 @@
 
 ## Latest News
 
-Ender 62 wins QvR. First nn to do so!
+Ender 62 wins QvR. First nn to do so! What was the difference? I was converting the epd’s to fen’s by tacking on
+a “ 0 1”. Now I’m tacking on “ X 80”, where X is the half move clock in the range 0-99. Also, self-play is now using 6 man TB.
 
 [Lichess PGN](https://lichess.org/vY9IXAWr)
 
+Also, Ender is starting to get the best of sf9tb from 12 man positions. Ender 62 got 1.5-0.5 from a 12 man played twice with colors reversed. Still early days, though.
+
 ### Self Play
+
 I’ve moved over mostly to self-play with 14 man epd’s. The high water mark was Ender 52 so far. In a 0.25s per move match from 200 12 man epd’s, we get:
 
 ```
