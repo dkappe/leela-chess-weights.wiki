@@ -2,6 +2,11 @@
 
 ## Latest News
 
+Ender 62 wins QvR. First nn to do so!
+
+[Lichess PGN](https://lichess.org/vY9IXAWr)
+
+### Self Play
 I’ve moved over mostly to self-play with 14 man epd’s. The high water mark was Ender 52 so far. In a 0.25s per move match from 200 12 man epd’s, we get:
 
 ```
