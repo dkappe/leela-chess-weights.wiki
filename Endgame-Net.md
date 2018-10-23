@@ -9,6 +9,15 @@ a “ 0 1”. Now I’m tacking on “ X 80”, where X is the half move clock i
 
 Also, Ender is starting to get the best of sf9tb from 12 man positions. Ender 62 got 1.5-0.5 from a 12 man played twice with colors reversed. Still early days, though.
 
+### Against 9149
+
+200 positions, TC 0.25 sec per move on 200 12 man positions.
+
+```
+Score of ID9149 vs Ender62: 94 - 144 - 162  [0.438] 400
+Elo difference: -43.66 +/- 26.34
+```
+
 ### Self Play
 
 I’ve moved over mostly to self-play with 14 man epd’s. The high water mark was Ender 52 so far. In a 0.25s per move match from 200 12 man epd’s, we get:
