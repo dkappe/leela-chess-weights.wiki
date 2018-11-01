@@ -1,3 +1,7 @@
+## Bender Builds
+
+For windows, you can find them [here](https://ci.appveyor.com/project/dkappe/bender/history). You want the `bender` or `bender-cuda10` branches.
+
 ## Rand Root Mod
 
 ```
