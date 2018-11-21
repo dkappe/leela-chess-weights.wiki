@@ -1,5 +1,7 @@
 ## Success
 
+(Note: one of the best Leela games I've seen came out of the experiment. See Kingcrusher's analysis here. https://www.youtube.com/watch?v=xu037yCWKDc&t=2s)
+
 So, the goal of the project was to reproduce a0 and beat stockfish. Specifically SF8 and at similar search sizes as a0 and sf8.
 
 I chose to simulate this by fixing the nodes per move at multiples of 80k (with smart pruning off) for Leela and 70m for SF8. I used net 11077, because it was the most recent when I started. I used no openings or egtb.
