@@ -1,6 +1,25 @@
-[Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/Ender128-76)
+[Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/Ender128-80)
 
 ## Latest News
+
+Some major developments. Thanks to @oscardssmith for suggesting the idea and providing some initial code for distilling problem positions. That's where the position's value evaluation by Ender is at least .5 winrate away from a predicted value. Initially I used @oscardssmith's code for generating random 6 man positions and using WDL tablebase values to get the predicted value.
+
+I've been mixing in 5k dodgy positions per 20k for a few rounds and the effect has been dramatic. Ender128-80 reached the best performance both in the endgame test suite and play performance (vs sf9tb with 250k nodes).
+
+```
+Test Suite:
+Ender 128-80 - 5 sec, 2 thr, 1.0 prune
+Success rate: 63.09% (94/149)
+Play:
+Score of stockfishTB vs Ender128-80: 140 - 156 - 104  [0.480] 400
+Elo difference: -13.90 +/- 29.33
+16p SFNODES=250000 LCNODES=62000
+```
+Batch 81 has dodgy positions mixed in with higher number of pieces, where the prediction is from SF9 with 350k nodes. BTW, no data is taken from SF9, it is just used to filter the positions that Ender is trained on.
+
+Stay tuned.
+
+## The 128x10 and Half-Move Clock
 
 - I’ve started training a 128x10 network and upped target to 16p. I continue to train the 64x6 Ender network on the self-play games produced by the 128x10.
 - I’ve started to add a random half-move clock value of between 0-99 to 10% of the epd start positions. Typical evaluations for drawn positions have converged rapidly to 0. So, for example, some of the drawn endgames in The Carlsen-Caruana WC match went from 2.5-3.0 (also in 11258) to 0.1-0.4.
