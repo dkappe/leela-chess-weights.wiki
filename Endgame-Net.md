@@ -2,6 +2,34 @@
 
 ## Latest News
 
+I glued up ID11258 and Ender83 to play as a UCI engine, Ender taking over when the piece count drops to 16 or less.
+
+- All engines had access to 6 man tb.
+- Openings were random 3 move Noomen, played twice with colors reversed.
+- TC 1s per move.
+- Leela Ratio 3.12
+
+This Frankenstein did well against Komodo 12, but not so well vs SF10.
+
+Komodo 12 results:
+```
+Score of Dual vs Komodo 12 TB 1: 6 - 0 - 14 [0.650]
+Elo difference: 107.54 +/- 78.22
+```
+[Games](https://lichess.org/study/D1B5WFVA)
+
+Stockfish 10 results:
+
+```
+Score of Dual vs Stockfish 10 TB: 3 - 7 - 10 [0.400]
+Elo difference: -70.44 +/- 111.56
+```
+
+[Games](https://lichess.org/study/Bzuglpg0)
+
+
+## Distilling Problem Positions
+
 Some major developments. Thanks to @oscardssmith for suggesting the idea and providing some initial code for distilling problem positions. That's where the position's value evaluation by Ender is at least .5 winrate away from a predicted value. Initially I used @oscardssmith's code for generating random 6 man positions and using WDL tablebase values to get the predicted value.
 
 I've been mixing in 5k dodgy positions per 20k for a few rounds and the effect has been dramatic. Ender128-80 reached the best performance both in the endgame test suite and play performance (vs sf9tb with 250k nodes).
