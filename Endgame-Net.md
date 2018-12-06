@@ -2,6 +2,10 @@
 
 ## Latest News
 
+I’m going to go into a little more detail on the “dodgy” position training. TBD
+
+## Franken-Ender
+
 I glued up ID11258 and Ender83 to play as a UCI engine, Ender taking over when the piece count drops to 16 or less.
 
 - All engines had access to 6 man tb.
@@ -27,6 +31,7 @@ Elo difference: -70.44 +/- 111.56
 
 [Games](https://lichess.org/study/Bzuglpg0)
 
+I’ve committed a “some assembly required” UCI wrapper to bolt Ender onto another net [here](https://github.com/dkappe/leela-chess-weights/tree/master/dual)
 
 ## Distilling Problem Positions
 
