@@ -2,6 +2,29 @@
 
 ## Latest News
 
+I ran a comparison match with ID11258 and Ender against Komodo 12. Leela Ratio was 0.75, and time per move was 2.5 seconds. In these matches, ID11258 plays a game to completion, then Ender takes over at 16p and replays the endgame. So two games are recorded.
+
+The results (divided by white and black) were:
+```
+White
+   # PLAYER                    : RATING    POINTS  PLAYED    (%)
+   1 Franken-Ender-83          : 3517.9      23.5      44   53.4%
+   2 Komodo 12                 : 3494.0      43.0      88   48.9%
+   3 ID11258 lc0 0.19.1-rc1    : 3486.0      21.5      44   48.9%
+
+Black
+   # PLAYER                    : RATING    POINTS  PLAYED    (%)
+   1 Komodo 12                 : 3494.0      45.0      78   57.7%
+   2 ID11258 lc0 0.19.1-rc2    : 3439.6      16.5      39   42.3%
+   3 Franken-Ender-88          : 3439.6      16.5      39   42.3%
+```
+
+You'll note I switched from Ender 83 for white and RC1, to Ender 88 and RC2 for black.
+
+The delta games, where the results were different, are here for [white](https://lichess.org/study/BCtbigIx) and [black](https://lichess.org/study/5xk3QG8a).
+
+## Dodgy Position Training
+
 I’m going to go into a little more detail on the “dodgy” position training. TBD
 
 ## Franken-Ender
