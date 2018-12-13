@@ -1,4 +1,4 @@
-[Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/Ender128-80)
+[Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/Ender128-88)
 
 ## Latest News
 
