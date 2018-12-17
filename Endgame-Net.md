@@ -2,6 +2,10 @@
 
 ## Latest News
 
+I’ve started training Ender 160x10-se. I will need to release Ender128-90l, the strongest of the 128 nets.
+
+## Matches
+
 I ran a comparison match with ID11258 and Ender against Komodo 12. Leela Ratio was 0.75, and time per move was 2.5 seconds. In these matches, ID11258 plays a game to completion, then Ender takes over at 16p and replays the endgame. So two games are recorded.
 
 The results (divided by white and black) were:
