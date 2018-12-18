@@ -4,7 +4,9 @@
 
 ## Latest News
 
-I’ve started training Ender 160x10-se. I will need to release Ender128-90l, the strongest of the 128 nets.
+I’ve started training Ender 160x10-se.
+
+I will need to release Ender128-90l, the strongest of the 128x10 nets. I trained the last bit with Q+Z (q * 0.25 + z * 0.75). It's possible that this incarnation of Ender could have become stronger, but it was getting harder and harder.
 
 ## Matches
 
