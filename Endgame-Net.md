@@ -33,7 +33,13 @@ The delta games, where the results were different, are here for [white](https://
 
 ## Dodgy Position Training
 
-I’m going to go into a little more detail on the “dodgy” position training. TBD
+I've been feeding "dodgy" positions to Ender. How do identify them? Well, I run sf10 300k node search against a big batch of epd's and convert the centipawn eval to the same scale as Leela via the formula
+
+```
+2/(1+math.exp(-0.004 * cp)) - 1
+```
+
+Then I run a 0 node search on the same epd via lc0 and get the value head via verbose move stats. Then if the absolute value of the difference between the sf10 and lc0 values is greater than 0.5, it's a dodgy position and is put into the training set for self-play.
 
 ## Franken-Ender
 
