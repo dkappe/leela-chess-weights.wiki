@@ -1,5 +1,5 @@
 TC: 2+2.
-Leela Ratio: 0.5 (around 1k-4k nps, depending on position)
+Leela Ratio: 0.05 (around 1k-4k nps, depending on position)
 Opponent: crafty 25.2
 
 Initial observations:
