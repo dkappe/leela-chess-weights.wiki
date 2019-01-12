@@ -8,24 +8,27 @@ Other distilled networks:
 - [11248-128x10-se](http://hforsten.com/leelaz/128x10-se-distill-ccrl-11248.pb.gz)
 - [11248-256x12-se](http://hforsten.com/leelaz/256x12-se-distill-ccrl-11248.pb.gz)
 
+And scs-ben’s other [small networks](http://webphactory.net/lczero/).
+
 ## Incomplete and Imperfect CPU Tournament
 
 For a sense of strength, here a tournament, 2+2, Noomen 3, played twice, no tb.
 
 ```
-   # PLAYER               : RATING  ERROR   POINTS  PLAYED    (%)
-   1 ethereal             :   3349     52    256.5     282   91.0%
-   2 crafty25.2           :   3040     38    208.0     327   63.6%
-   3 ID35975              :   3019     43    124.5     214   58.2%
-   4 ID11248-128x10-se    :   3013     34    203.0     343   59.2%
-   5 ID11258-96x8-se-5    :   3011     44    110.0     197   55.8%
-   6 ID36092              :   3003     60     59.5     102   58.3%
-   7 ID35689              :   2983     52     83.0     137   60.6%
-   8 amoeba               :   2949     99     16.5      33   50.0%
-   9 ID11248-256x12-se    :   2781     70     26.5      83   31.9%
-  10 winter               :   2760    132      6.0      24   25.0%
-  11 crafty19.18          :   2689     40     74.0     327   22.6%
-  12 ID11258              :   2668     67     26.0     124   21.0%
-  13 ID11258-16x2-se-3    :   2582     68     21.5     126   17.1%
-  14 ID11258-16x2-se-4    :   2573     66     24.0     159   15.1%
+   # PLAYER                  : RATING  ERROR   POINTS  PLAYED    (%)
+   1 ethereal                :   3385     52    278.5     306   91.0%
+   2 crafty25.2              :   3077     34    224.0     351   63.8%
+   3 ID36092                 :   3056     52     78.0     128   60.9%
+   4 ID11258-96x8-se-5       :   3054     37    161.0     280   57.5%
+   5 ID35975                 :   3052     40    137.5     236   58.3%
+   6 ID11248-128x10-se       :   3046     32    215.5     366   58.9%
+   7 ID35689                 :   3020     48     96.0     159   60.4%
+   8 scs-64x8-run1-550000    :   2975     84     21.5      46   46.7%
+   9 amoeba                  :   2949     54     56.5     126   44.8%
+  10 winter                  :   2842     58     33.5     111   30.2%
+  11 ID11248-256x12-se       :   2829     57     36.5     109   33.5%
+  12 crafty19.18             :   2726     37     79.0     351   22.5%
+  13 ID11258                 :   2707     61     26.0     124   21.0%
+  14 ID11258-16x2-se-3       :   2621     73     21.5     126   17.1%
+  15 ID11258-16x2-se-4       :   2612     65     24.0     159   15.1%
 ```
