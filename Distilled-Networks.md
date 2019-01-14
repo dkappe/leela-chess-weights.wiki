@@ -38,3 +38,25 @@ For a sense of strength, here a tournament, 2+2, Noomen 3, played twice, no tb.
 White advantage = 45.21 +/- 8.08
 Draw rate (equal opponents) = 36.60 % +/- 1.51
 ```
+
+## Installing on CPU System
+
+You will need a recent lc0 executable to run the nets. You can find v0.20.1 [here](https://github.com/LeelaChessZero/lc0/releases/tag/v0.20.1)
+
+If you are running on cpu, you want the blas flavor. 
+
+As far as setting it up, it’s a uci engine. Point your GUI at it. The three uci options worth changing are: 
+
+`option name WeightsFile type string default <autodiscover>` 
+
+You’ll want to point it at wherever you placed the .pb.gz weights file. 
+
+`option name DirichletNoise type check default false` 
+
+You’ll want to set this to true to get a little variety in play. 
+
+`option name SyzygyPath type string default`
+
+You want a semicolon separated list of dirs where you keep your endgame tablebases. 
+
+Best of luck. 
