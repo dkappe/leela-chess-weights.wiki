@@ -15,6 +15,12 @@ And scs-ben’s other [small networks](http://webphactory.net/lczero/).
 
 I distilled a 200x20-se network under the assumption that it would be as strong as the 256x20 and faster. Well, not quite. Maybe it needs to be a little bigger. 216x20?
 
+```
+   # PLAYER                  :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
+   1 ID11258                 :       0     22    22.0      40  55.0      94    5   34    1  85.0
+   2 ID11258-200x20-se-10    :     -35     22    18.0      40  45.0     ---    1   34    5  85.0
+```
+
 - [11258-200x20-se](https://mega.nz/#!EJlAXCbD!NbnA2xXlqynlRhSiDczEBRaoXYpIPkEJRduQ0189UgI)
 
 ## Incomplete and Imperfect CPU Tournament
