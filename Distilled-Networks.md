@@ -11,6 +11,12 @@ Other distilled networks:
 
 And scs-ben’s other [small networks](http://webphactory.net/lczero/).
 
+## "Turbo" Network
+
+I distilled a 200x20-se network under the assumption that it would be as strong as the 256x20 and faster. Well, not quite. Maybe it needs to be a little bigger. 216x20?
+
+- [11258-200x20-se](https://mega.nz/#!EJlAXCbD!NbnA2xXlqynlRhSiDczEBRaoXYpIPkEJRduQ0189UgI)
+
 ## Incomplete and Imperfect CPU Tournament
 
 For a sense of strength, here a tournament, 2+2, Noomen 3, played twice, no tb. (Used ccrl loose anchors for ab engines.)
