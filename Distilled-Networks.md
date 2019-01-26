@@ -1,3 +1,11 @@
+## Goals
+
+Once I have the sweet spot, I'll need to optimize the distillation process and then distill Ender as well.
+I also have some search changes that will help on low nodes and cpu.
+My goal is to beat Ethereal 1CPU. Still about 200-250 elo short.
+
+## Info
+
 In an attempt to find the dimensions that work best on CPU, I've been distilling the test 10 network, ID11258 down to various sized se networks.
 
 - [11258-16x2-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-16x2-se)
