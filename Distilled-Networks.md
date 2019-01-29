@@ -34,6 +34,29 @@ I distilled a 200x20-se network under the assumption that it would be as strong 
 
 - [11258-200x20-se](https://mega.nz/#!EJlAXCbD!NbnA2xXlqynlRhSiDczEBRaoXYpIPkEJRduQ0189UgI)
 
+## 11258 Focused Tournament
+
+To support my hunt for the best dimensions, I've narrowed the tournament to just 11258 derived nets and
+anchor nets.
+
+```
+   # PLAYER               :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
+   1 ethereal             :    3281     52   235.0     259  90.7     100  218   34    7  13.1
+   2 ID11258-112x9-se     :    2984     39   128.5     209  61.5      67  100   57   52  27.3
+   3 crafty25.2           :    2972     40   161.5     257  62.8      73  139   45   73  17.5
+   4 ID11258-96x8-se-5    :    2955     42   157.0     254  61.8      63  121   72   61  28.3
+   5 cheng4               :    2945     42    82.5     146  56.5      65   67   31   48  21.2
+   6 ID11258-128x10-se    :    2929     62    55.0      94  58.5      87   39   32   23  34.0
+   7 amoeba               :    2883     43    81.5     166  49.1     100   59   45   62  27.1
+   8 ID11258-24x3-se      :    2722     59    38.5     115  33.5      65   32   13   70  11.3
+   9 winter               :    2707     42    47.5     171  27.8     100   35   25  111  14.6
+  10 crafty19.18          :    2573     48    52.0     267  19.5     100   35   34  198  12.7
+  11 ID11258-16x2-se-4    :    2413     78    17.0     174   9.8     ---    8   18  148  10.3
+
+White advantage = 56.51 +/- 11.67
+Draw rate (equal opponents) = 29.94 % +/- 1.84
+```
+
 ## Incomplete and Imperfect CPU Tournament
 
 For a sense of strength, here a tournament, 2+2, Noomen 3, played twice, no tb. (Used ccrl loose anchors for ab engines.)
