@@ -1,3 +1,7 @@
+## **Update**
+
+Err323 put together a CCRL dataset, already converted into V3 training format. The blog post can be found [here](http://blog.lczero.org/2018/09/a-standard-dataset.html).
+
 ## What You Will be Able to do
 
 After reading this article, you should be able to take a collection of PGN's and train a net using [lczero-training](https://github.com/LeelaChessZero/lczero-training).
