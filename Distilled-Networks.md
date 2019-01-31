@@ -38,7 +38,7 @@ I distilled a 200x20-se network under the assumption that it would be as strong 
 ## 11258 Focused Tournament
 
 To support my hunt for the best dimensions, I've narrowed the tournament to just 11258 derived nets and
-anchor nets.
+anchor engines.
 
 ```
    # PLAYER               :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
