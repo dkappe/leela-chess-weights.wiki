@@ -94,6 +94,15 @@ White advantage = 42.08 +/- 5.20
 Draw rate (equal opponents) = 39.19 % +/- 0.97
 ```
 
+## What is Knowledge Distillation?
+
+First, let me point you at a decent [article](https://medium.com/neural-machines/knowledge-distillation-dc241d7c2322).
+
+A brief discription:
+
+When you train a network, you feed it the history and position info and the value (game outcome) and policy from the move made (supervised learning) or the policy values from the 800 node search. In distilling, you use regular training data for history and position info, but value and policy comes from the teacher network. And yes, you could distill to a bigger network.
+
+
 ## Installing on CPU System
 
 You will need a recent lc0 executable to run the nets. You can find v0.20.1 [here](https://github.com/LeelaChessZero/lc0/releases/tag/v0.20.1)
