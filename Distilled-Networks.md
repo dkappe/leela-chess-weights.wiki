@@ -15,6 +15,7 @@ In an attempt to find the dimensions that work best on CPU, I've been distilling
 - [11258-96x8-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-96x8-se)
 - [11258-104x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-104x9-se)
 - [11258-112x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-112x9-se)
+- [11258-112x10-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-112x10-se)
 - [11258-120x10-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-120x10-se)
 - [11258-128x10-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-128x10-se) - both the regular and swa nets
 
@@ -46,24 +47,25 @@ anchor engines.
 
 ```
    # PLAYER               :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
-   1 ethereal             :    3274     43   325.5     363  89.7     100  297   57    9  15.7
-   2 ID11258-112x9-se     :    2992     31   233.5     374  62.4      66  170  127   77  34.0
-   3 ID11258-104x9-se     :    2981     38   164.5     263  62.5      68  122   85   56  32.3
-   4 ID11258-120x10-se    :    2969     29   216.5     350  61.9      72  161  111   78  31.7
-   5 ID11258-96x8-se-5    :    2957     32   218.0     361  60.4      51  162  112   87  31.0
-   6 cheng4               :    2956     34   145.0     254  57.1      54  113   64   77  25.2
-   7 crafty25.2           :    2954     31   213.5     360  59.3      66  176   75  109  20.8
-   8 ID11258-128x10-se    :    2944     32   194.0     331  58.6      73  137  114   80  34.4
-   9 ID11258-48x5-se      :    2928     39   134.5     239  56.3      89  100   69   70  28.9
-  10 amoeba               :    2895     33   134.0     270  49.6     100   99   70  101  25.9
-  11 ID11258-32x4-se      :    2769     40    92.5     250  37.0      98   63   59  128  23.6
-  12 winter               :    2712     36    76.0     277  27.4      72   51   50  176  18.1
-  13 ID11258-24x3-se      :    2696     37    86.0     301  28.6     100   63   46  192  15.3
-  14 crafty19.18          :    2571     39    68.0     369  18.4     100   42   52  275  14.1
-  15 ID11258-16x2-se-4    :    2365     66    19.5     280   7.0     ---    9   21  250   7.5
+   1 ethereal             :    3272     41   343.0     383  89.6     100  312   62    9  16.2
+   2 ID11258-112x9-se     :    2985     30   243.0     394  61.7      70  174  138   82  35.0
+   3 ID11258-104x9-se     :    2972     35   174.0     284  61.3      66  127   94   63  33.1
+   4 ID11258-120x10-se    :    2962     30   226.5     372  60.9      58  167  119   86  32.0
+   5 ID11258-96x8-se-5    :    2958     30   229.5     380  60.4      57  168  123   89  32.4
+   6 ID11258-112x10-se    :    2954     33   170.5     286  59.6      55  122   97   67  33.9
+   7 crafty25.2           :    2951     30   223.0     380  58.7      52  183   80  117  21.1
+   8 cheng4               :    2950     33   154.0     274  56.2      65  119   70   85  25.5
+   9 ID11258-128x10-se    :    2941     30   204.0     351  58.1      85  143  122   86  34.8
+  10 ID11258-48x5-se      :    2916     34   151.5     277  54.7      85  109   85   83  30.7
+  11 amoeba               :    2891     31   142.0     290  49.0     100  105   74  111  25.5
+  12 ID11258-32x4-se      :    2764     39    97.5     272  35.8      97   65   65  142  23.9
+  13 winter               :    2711     35    80.5     297  27.1      74   53   55  189  18.5
+  14 ID11258-24x3-se      :    2694     34    89.5     321  27.9     100   64   51  206  15.9
+  15 crafty19.18          :    2587     38    74.5     389  19.2     100   46   57  286  14.7
+  16 ID11258-16x2-se-4    :    2388     58    22.0     300   7.3     ---   10   24  266   8.0
 
-White advantage = 53.62 +/- 7.11
-Draw rate (equal opponents) = 34.23 % +/- 1.27
+White advantage = 48.90 +/- 6.80
+Draw rate (equal opponents) = 34.77 % +/- 1.13
 ```
 
 ## Incomplete and Imperfect CPU Tournament
