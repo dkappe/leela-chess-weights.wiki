@@ -1,4 +1,4 @@
-I wanted to see how many games it would take to train up a full size net (256x20-se) with a combination of supervised and reinforcement learning. I took the games from CCRL, CEGT and Kingbase, folded in 3 million Ender games, and added 3.5 million self-play games with 6 man tablebases, and trained with a sliding 600k window.
+I wanted to see how many games it would take to train up a full size net (256x20-se) with a combination of supervised and reinforcement learning. I took the games from CCRL, CEGT and Kingbase, folded in 3 million [Ender](https://github.com/dkappe/leela-chess-weights/wiki/Endgame-Net) games, and added 3.5 million self-play games with 6 man tablebases, and trained with a sliding 600k window.
 
 The result is promising, but goosing Maddex to a higher level than t10 and t30 will take a lot more games. So I’m leaving the field to others and focusing on non-leela style nets.
 
