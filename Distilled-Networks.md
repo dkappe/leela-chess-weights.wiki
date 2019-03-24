@@ -1,3 +1,9 @@
+## Done!
+
+I have completed the 32930 net distilled to 112x9-se and the Ender128-90l net distilled to 112x9-se.
+
+Enjoy.
+
 ## Goals
 
 Once I have the sweet spot, I'll need to optimize the distillation process and then distill Ender as well.
@@ -18,6 +24,7 @@ In an attempt to find the dimensions that work best on CPU, I've been distilling
 - [11258-104x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-104x9-se)
 - [11258-112x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-112x9-se)
 - [32930-112x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/32930-112x9-se)
+- [ender-112x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/ender-112x9-se)
 - [11258-120x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-120x9-se)
 - [11258-128x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-128x9-se)
 - [11258-112x10-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-112x10-se)
