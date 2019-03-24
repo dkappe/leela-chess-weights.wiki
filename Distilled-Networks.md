@@ -17,6 +17,7 @@ In an attempt to find the dimensions that work best on CPU, I've been distilling
 - [11258-96x8-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-96x8-se)
 - [11258-104x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-104x9-se)
 - [11258-112x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-112x9-se)
+- [32930-112x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/32930-112x9-se)
 - [11258-120x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-120x9-se)
 - [11258-128x9-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-128x9-se)
 - [11258-112x10-se](https://github.com/dkappe/leela-chess-weights/releases/tag/11258-112x10-se)
