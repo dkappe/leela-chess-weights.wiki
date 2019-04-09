@@ -7,3 +7,18 @@ A little while back the antifish project made a splash by apparently outperformi
 I tried it on 32930 and my own net, Maddex. It always bumped up the performance by about 30 elo.
 
 ## The Nets
+* [32930-boost-1000.pb.gz](https://mega.nz/#!RdcDCQrY!wB5n7VTZL2Kuyr9LrXI055AbrEcrDKPAzYIN_bRXS8I)
+
+## Performance
+
+Very premilinary at 2+2 on a 1060:
+
+```
+   # PLAYER              :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
+   1 32930-boost-1000    :       0     30    33.5      60  55.8      77   12   43    5  71.7
+   2 32930               :     -25     49    14.0      30  46.7      78    3   22    5  73.3
+   3 11258               :     -62     50    12.5      30  41.7     ---    2   21    7  70.0
+
+White advantage = 78.53 +/- 24.80
+Draw rate (equal opponents) = 82.20 % +/- 7.64
+```
