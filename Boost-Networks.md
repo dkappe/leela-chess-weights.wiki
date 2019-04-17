@@ -8,10 +8,11 @@ I tried it on 32930 and my own net, Maddex. It always bumped up the performance 
 
 ## The Nets
 * [32930-boost-1000.pb.gz](https://mega.nz/#!RdcDCQrY!wB5n7VTZL2Kuyr9LrXI055AbrEcrDKPAzYIN_bRXS8I)
+* [32930-boost-7000.pb.gz](https://mega.nz/#!xMkXDa6R!AOBgab6peMzvm3C_vuYocVzzSgvhBxkHRoi8mnNHCpo)
 
 ## Performance
 
-Very premilinary at 2+2 on a 1060:
+Very premilinary at 2+2 on a 1060, but 7000 steps is about the same h2h and vs SF10 at 1+1:
 
 ```
    # PLAYER              :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
@@ -22,3 +23,5 @@ Very premilinary at 2+2 on a 1060:
 White advantage = 78.53 +/- 24.80
 Draw rate (equal opponents) = 82.20 % +/- 7.64
 ```
+
+
