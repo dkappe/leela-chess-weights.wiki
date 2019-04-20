@@ -9,6 +9,7 @@ I tried it on 32930 and my own net, Maddex. It always bumped up the performance 
 ## The Nets
 * [32930-boost-1000.pb.gz](https://mega.nz/#!RdcDCQrY!wB5n7VTZL2Kuyr9LrXI055AbrEcrDKPAzYIN_bRXS8I)
 * [32930-boost-7000.pb.gz](https://mega.nz/#!xMkXDa6R!AOBgab6peMzvm3C_vuYocVzzSgvhBxkHRoi8mnNHCpo)
+* [41800-boost-7000.pb.gz](https://mega.nz/#!cY9RkAKD!XtPU6n-btvyCX41vZyNUkuN2BPGFN5xnN_yMCcE0ZLQ)
 
 ## Performance
 
