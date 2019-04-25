@@ -9,20 +9,35 @@ I tried it on 32930 and my own net, Maddex. It always bumped up the performance 
 ## The Nets
 * [32930-boost-1000.pb.gz](https://mega.nz/#!RdcDCQrY!wB5n7VTZL2Kuyr9LrXI055AbrEcrDKPAzYIN_bRXS8I)
 * [32930-boost-7000.pb.gz](https://mega.nz/#!xMkXDa6R!AOBgab6peMzvm3C_vuYocVzzSgvhBxkHRoi8mnNHCpo)
+* [41800-boost-1000.pb.gz](https://mega.nz/#!NENk3YrS!dC8o_ZrK-K4zc491o-Pci6eNazgg4YwW2NErpWc8Knw)
 * [41800-boost-7000.pb.gz](https://mega.nz/#!cY9RkAKD!XtPU6n-btvyCX41vZyNUkuN2BPGFN5xnN_yMCcE0ZLQ)
 
-## Performance
 
-Very premilinary at 2+2 on a 1060, but 7000 steps is about the same h2h and vs SF10 at 1+1:
+## Performance: 32930
+
+Very premilinary at 2+2 on a 1060:
 
 ```
    # PLAYER              :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
-   1 32930-boost-1000    :       0     30    33.5      60  55.8      77   12   43    5  71.7
-   2 32930               :     -25     49    14.0      30  46.7      78    3   22    5  73.3
-   3 11258               :     -62     50    12.5      30  41.7     ---    2   21    7  70.0
+   1 stockfishTB3        :       0   ----   309.0     494  62.6     100  179  260   55  52.6
+   2 32930               :     -79     36    74.5     190  39.2      74   26   97   67  51.1
+   3 32930-boost-7000    :     -97     36    68.5     186  36.8      64   17  103   66  55.4
+   4 32930-boost-1000    :    -107     44    42.0     118  35.6     ---   12   60   46  50.8
 
-White advantage = 78.53 +/- 24.80
-Draw rate (equal opponents) = 82.20 % +/- 7.64
+White advantage = 59.37 +/- 10.81
+Draw rate (equal opponents) = 58.68 % +/- 2.51
 ```
+## Performance: 41800
 
+So far, 1+1:
 
+```
+   # PLAYER              :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
+   1 stockfishTB3        :       0   ----  1014.0    1732  58.5     100  550  928  254  53.6
+   2 41800               :     -47     19   253.0     581  43.5      78   88  330  163  56.8
+   3 41800-boost-1000    :     -57     19   242.5     575  42.2      97   94  297  184  51.7
+   4 41800-boost-7000    :     -84     20   222.5     576  38.6     ---   72  301  203  52.3
+
+White advantage = 62.03 +/- 5.48
+Draw rate (equal opponents) = 57.52 % +/- 1.27
+```
