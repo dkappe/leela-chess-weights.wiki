@@ -8,8 +8,9 @@ If you like to watch engines play against each other, these nets are not for you
 
 How were they trained? By taking lichess games and producing Q and policy data from low depth SF10 searches. These are then trained against q+z. Basically we combine flawed human play with sf10 smarts (but not too smart) to give us a more swashbuckling and occasionally positional opponent.
 
-The net will run on CPU or GPU as it is a 48x5 net.
+The net will run on CPU or GPU as it is a 48x5 net. Important: looks like 48x5 with the convolutional policy head won't run on all BLAS versions. I'm training up a 128x10 version so it will run on most.
 
 # Releases
 
-* [Bad Gyal 1](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-1)
+* [Bad Gyal 1](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-1). This is a 20k step version.
+* [Bad Gyal 2](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-2). This is the full 200k step version with 3 LR drops.
