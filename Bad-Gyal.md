@@ -16,4 +16,6 @@ The net will run on CPU or GPU as it is a 48x5 net. Important: looks like 48x5 w
 * [Bad Gyal 2](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-2). This is the full 200k step version with 3 LR drops.
 * [Bad Gyal 128x10](https://github.com/dkappe/leela-chess-weights/releases/tag/badgyal-128x10) A 128x10 version of Bad Gyal 2. My target is 48x5, so I'm unlikely to make very many of these.
 * [Bad Gyal 3](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-3) This time 64x6 to avoid blas issues. Hopefully endgame and bad moves in imbalanced positions have been resolved.
-* [Bad Gyal 4](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-4) 128x10. I'll release different sizes at the end, but sticking with 128x10 for the moment.
+* [Bad Gyal 4](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-4) 128x10. Ignore this net. Endgame data was bad.
+* [Bad Gyal 4a](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-4a) 128x10. Rerun without the
+faulty endgame data. Probably the strongest tactical net (including T40, LD2, etc.).
