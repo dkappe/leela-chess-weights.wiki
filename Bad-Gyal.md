@@ -10,6 +10,12 @@ How were they trained? By taking lichess games and producing Q and policy data f
 
 The net will run on CPU or GPU as it is a 48x5 net. Important: looks like 48x5 with the convolutional policy head won't run on all BLAS versions. I'm training up a 128x10 version so it will run on most.
 
+Right now the net is a bit stupid when it has a big material imbalance or is in the endgame. That’s simply an issue with the lichess training data not having much play after someone drops a rook or gets into a lost ending. I’m playing out all non-terminal position games to alleviate that issue.
+
+# Good Gyal and Evil Gyal
+
+I’m training nets on the same data, but with different q-ratios. Good Gyal is at a q-ratio of 0.75, which means it gets more influence from Stockfish, while Evil Gyal is at a q-ratio of 0.25, so more influence from sleazy human blitz play.
+
 # Releases
 
 * [Bad Gyal 1](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-1). This is a 20k step version.
