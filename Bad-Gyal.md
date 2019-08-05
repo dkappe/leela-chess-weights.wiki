@@ -27,3 +27,4 @@ I’m training nets on the same data, but with different q-ratios. Good Gyal is 
 faulty endgame data. Probably the strongest tactical net (including T40, LD2, etc.).
 * [Bad Gyal 5](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-5) 128x10. 1.3M games. q-ratio 0.5.
 * [Good Gyal 5](https://github.com/dkappe/leela-chess-weights/releases/tag/good-gyal-5) 48x5, trained on the same data as Bad Gyal 5, but at a q-ratio of 0.75. MiniHuman on lichess updated to use this net.
+* [Evil Gyal 6](https://github.com/dkappe/leela-chess-weights/releases/tag/evilgyal-6) 48x5, q-ratio 0.25, 2M games.
