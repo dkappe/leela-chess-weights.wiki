@@ -2,6 +2,10 @@
 
 If you'd like to play Bad Gyal on a Raspberry PI 3, [you can find her here.](https://lichess.org/@/MiniHuman)
 
+# On Android
+
+The latest 0.22 executables can be found [here](https://github.com/LeelaChessZero/lc0/pull/848#issuecomment-520187947).
+
 # Training the Ideal Sparring Partner
 
 If you like to watch engines play against each other, these nets are not for you. They are designed to give humans good sparring partners. ("Bad Gyal" is Jamaican for "bad girl.")
