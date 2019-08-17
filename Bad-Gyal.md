@@ -34,4 +34,6 @@ faulty endgame data. Probably the strongest tactical net (including T40, LD2, et
 * [Evil Gyal 6](https://github.com/dkappe/leela-chess-weights/releases/tag/evilgyal-6) 48x5, q-ratio 0.25, 2M games.
 * [Good Gyal 6](https://github.com/dkappe/leela-chess-weights/releases/tag/good-gyal-6) 192x16, q-ratio 0.75, 2M games.
 * [Bad Gyal 6](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-6) 128x10, q-ratio 0.5, 2M games.
+* [Bad Gyal 7](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-7) 128x10, q-ratio 0.5, 2.48M games.
+
 
