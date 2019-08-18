@@ -20,6 +20,20 @@ Right now the net is a bit stupid when it has a big material imbalance or is in 
 
 I’m training nets on the same data, but with different q-ratios. Good Gyal is at a q-ratio of 0.75, which means it gets more influence from Stockfish, while Evil Gyal is at a q-ratio of 0.25, so more influence from sleazy human blitz play.
 
+# Progress
+
+A running 800 node gauntlet.
+
+```
+   # PLAYER        :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
+   1 Bad Gyal 7    :      14      8  1028.5    2000  51.4      81  725  607  668  30.4
+   2 Bad Gyal 6    :       7      9  1000.5    2000  50.0      82  693  615  692  30.8
+   3 Bad Gyal 5    :       0      8   971.0    2000  48.5     ---  665  612  723  30.6
+
+White advantage = 34.13 +/- 5.27
+Draw rate (equal opponents) = 30.79 % +/- 0.86
+```
+
 # Releases
 
 * [Bad Gyal 1](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-1). This is a 20k step version.
