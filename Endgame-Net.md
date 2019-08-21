@@ -1,5 +1,7 @@
 # The Story of Ender
 
+This page is organized in reverse chronological order, in other words the beginnings are at the bottom.
+
 [Latest release](https://github.com/dkappe/leela-chess-weights/releases/tag/Ender128-90l)
 
 ## Latest News
