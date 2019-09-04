@@ -34,6 +34,17 @@ White advantage = 34.13 +/- 5.27
 Draw rate (equal opponents) = 30.79 % +/- 0.86
 ```
 
+Versus 1 CPU engines from high on the CCRL list, the results are promising (1070 vs 1CPU 1+1):
+```
+   # PLAYER        :  RATING  ERROR  POINTS  PLAYED   (%)  CFS(%)    W    D    L  D(%)
+   1 Bad Gyal 7    :    3301     57    39.0      53  73.6     100   30   18    5  34.0
+   2 pedone        :    3132     89     7.5      27  27.8      62    4    7   16  25.9
+   3 LazyGull      :    3104     92     6.5      26  25.0     ---    1   11   14  42.3
+
+White advantage = 56.50 +/- 45.30
+Draw rate (equal opponents) = 43.42 % +/- 9.38
+```
+
 # Releases
 
 * [Bad Gyal 1](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-1). This is a 20k step version.
