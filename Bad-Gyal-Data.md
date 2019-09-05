@@ -1,3 +1,5 @@
+**The data is still in process of being uploaded.**
+
 These are Bad Gyal V4 training files.
 
 **Note: the data has Q and Policy, but the data for WDL is zeroed out. It isn't useful for training a WDL head, just classical.**
@@ -10,3 +12,7 @@ model:
   value: classical
 ...
 ```
+
+The data, 2182167 games with Q and policy data from Stockfish 10, can be found [here](https://mega.nz/#F!URkwyQyS).
+
+More info as I have time.
