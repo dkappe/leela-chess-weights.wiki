@@ -13,6 +13,6 @@ model:
 ...
 ```
 
-The data, 2182167 games with Q and policy data from Stockfish 10, can be found [here](https://mega.nz/#F!URkwyQyS).
+The data, 2182167 games with Q and policy data from Stockfish 10, can be found [here](https://mega.nz/#F!URkwyQyS) under the directory 'Steinitz.'
 
 More info as I have time.
