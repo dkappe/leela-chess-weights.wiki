@@ -13,6 +13,6 @@ model:
 ...
 ```
 
-The data, 2182167 lichess games played out to terminal and augmented with Q and policy data from Stockfish 10, can be found [here](https://mega.nz/#F!URkwyQyS!wihlWyuVAKqbejJDDEB19A) under the directory 'Steinitz.'
+The data, 2182167 lichess games played out to terminal and augmented with Q and policy data from Stockfish 10, can be found [here](https://www.dropbox.com/sh/ub4km22ear5q5d6/AADPkvqN3ilCzk2qfN3ZeVzoa?dl=0) under the directory 'Steinitz.'
 
 More info as I have time.
