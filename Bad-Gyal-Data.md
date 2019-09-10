@@ -1,4 +1,4 @@
-**The data is still in process of being uploaded.**
+**The data has finished uploading. Mega.nz lowered their free storage from 50GB to 15GB, so I had to relocate to Drop Box. **
 
 These are Bad Gyal V4 training files.
 
