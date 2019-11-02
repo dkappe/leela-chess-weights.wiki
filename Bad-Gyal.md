@@ -1,3 +1,5 @@
+Bad Gyal is done. The final release, Bad Gyal 8, is available below.
+
 # On Lichess
 
 If you'd like to play Bad Gyal on a Raspberry PI 3, [you can find her here.](https://lichess.org/@/MiniHuman)
@@ -61,6 +63,6 @@ faulty endgame data. Probably the strongest tactical net (including T40, LD2, et
 * [Bad Gyal 6](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-6) 128x10, q-ratio 0.5, 2M games.
 * [Bad Gyal 7](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-7) 128x10, q-ratio 0.5, 2.48M games.
 * [Good Gyal 7](https://github.com/dkappe/leela-chess-weights/releases/tag/good-gyal-7) 192x16, q-ratio 0.75, 2.48M games.
-
+* [Bad Gyal 8](https://github.com/dkappe/leela-chess-weights/releases/tag/bad-gyal-8) 128x10, q-ratio 0.5
 
 
