@@ -9,3 +9,4 @@ It doesn't make use of the full leela training pipeline, so only partial credit 
 Anyhow, download and enjoy (or play it on [lichess](https://lichess.org/@/MiniHuman)).
 
 * [Mean Girl 7](https://github.com/dkappe/leela-chess-weights/releases/tag/mean-girl-7) 32x4, q-ratio 0.25, 2.48M games.
+* [Mean Girl 8](https://github.com/dkappe/leela-chess-weights/releases/tag/mean-girl-8) 32x4, q-ratio 0.5, 5M games.
