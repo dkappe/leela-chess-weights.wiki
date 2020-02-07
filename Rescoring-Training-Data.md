@@ -64,7 +64,7 @@ Some important snippets:
 
 **IMPORTANT: RUNNING RESCORER WILL ERASE YOUR ORIGINAL TRAINING FILES.**
 
-So lets run rescorer.
+So lets run rescorer. (Of course, make sure to remove the LICENSE file out of t60 data dirs, otherwise you will get a segfault.)
 
 ```
 mkdir out
