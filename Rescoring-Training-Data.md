@@ -17,10 +17,16 @@ pkg-resources==0.0.0
 ```
 ## Building
 
-Hopefully everything is configured properly and you can just go to the source directory and type
+I'm using ubuntu, but Windows should be vaguely similar. Hopefully everything is configured properly and you can just go to the source directory and type
 
 ```
 ./build.sh
 ```
 
-After much downloading of protobuf and compiling, a lc0 binary should be in 
+After much downloading of protobuf and compiling, a lc0 binary should be in `build/release` and ready to be copied to a directory. I create a bin directory. A `ls -l` should show the following:
+
+```
+-rwxr-xr-x 1 dkappe dkappe 1912720 Feb  6 23:15 rescorer
+drwxr-xr-x 3 dkappe dkappe    4096 Feb  6 23:17 rescorer@exe
+drwxr-xr-x 4 dkappe dkappe    4096 Feb  6 23:17 subprojects
+```
