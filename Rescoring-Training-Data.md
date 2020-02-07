@@ -64,3 +64,8 @@ Some important snippets:
 
 **IMPORTANT: RUNNING RESCORER WILL ERASE YOUR ORIGINAL TRAINING FILES.**
 
+So lets run rescorer.
+
+```
+./bin/rescorer rescore --syzygy-paths=/home/dkappe/chess/egtb --input=./t60 --output=rescored
+```
