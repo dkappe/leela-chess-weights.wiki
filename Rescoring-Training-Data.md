@@ -30,3 +30,37 @@ After much downloading of protobuf and compiling, a lc0 binary should be in `bui
 drwxr-xr-x 3 dkappe dkappe    4096 Feb  6 23:17 rescorer@exe
 drwxr-xr-x 4 dkappe dkappe    4096 Feb  6 23:17 subprojects
 ```
+
+## The Data
+
+I have a directory called `t60` to which I have downloaded some training files:
+
+```
+drwxr-xr-x 2 dkappe dkappe 598016 Dec  8 06:17 training-run1-20191208-1217
+drwxr-xr-x 2 dkappe dkappe 286720 Dec  8 07:17 training-run1-20191208-1317
+```
+
+Both of those directories have files of the form `training.30837054.gz` that contain the training records for one game.
+
+## Rescoring with Syzygy
+
+A little help can be had with `./bin/rescorer rescore --help`
+
+Some important snippets:
+
+```
+       --syzygy-paths=STRING
+               List of Syzygy tablebase directories
+
+       --gaviotatb-paths=STRING
+               List of Gaviota tablebase directories
+
+       --input=STRING
+               Directory with gzipped files in need of rescoring.
+
+       --output=STRING
+               Directory to write rescored files.
+```
+
+**IMPORTANT: RUNNING RESCORER WILL ERASE YOUR ORIGINAL TRAINING FILES.**
+
