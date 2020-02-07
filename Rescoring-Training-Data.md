@@ -33,11 +33,11 @@ drwxr-xr-x 4 dkappe dkappe    4096 Feb  6 23:17 subprojects
 
 ## The Data
 
-I have a directory called `t60` to which I have downloaded some training files:
+I have a directory called `t40` to which I have downloaded some training files:
 
 ```
-drwxr-xr-x 2 dkappe dkappe 598016 Dec  8 06:17 training-run1-20191208-1217
-drwxr-xr-x 2 dkappe dkappe 286720 Dec  8 07:17 training-run1-20191208-1317
+drwxr-xr-x 2 dkappe dkappe 536576 Feb  7 00:00 training-run1-20190726-1017
+drwxr-xr-x 2 dkappe dkappe 270336 Jul 26  2019 training-run1-20190726-1117
 ```
 
 Both of those directories have files of the form `training.30837054.gz` that contain the training records for one game.
@@ -67,5 +67,40 @@ Some important snippets:
 So lets run rescorer.
 
 ```
-./bin/rescorer rescore --syzygy-paths=/home/dkappe/chess/egtb --input=./t60 --output=rescored
+mkdir out
+./bin/rescorer rescore --threads=4 --syzygy-paths=/home/dkappe/chess/egtb --input=/home/dkappe/deep3/data/t40/training-run1-20190726-1017/ --output=out
 ```
+
+and the output:
+
+```
+       _
+|   _ | |
+|_ |_ |_| v0.23.0-dev+git.74a5d42 built Feb  6 2020
+Found 510WDL, 0 DTM and 510 DTZ tablebase files.
+Thread: 0 starting
+Thread: 1 starting
+Thread: 2 starting
+Thread: 3 starting
+Games processed: 13223
+Positions processed: 1636979
+Rescores performed: 28136
+Cumulative outcome change: 28136
+Secondary rescores performed: 3188
+Secondary rescores performed used dtz: 824
+Number of policy values boosted by dtz or dtm 0
+Number of policy values boosted by dtm 0
+Orig policy_sum dist of boost candidate:
+ -nan -nan -nan -nan -nan -nan -nan -nan -nan -nan -nan
+Boosted policy_sum dist of boost candidate:
+ -nan -nan -nan -nan -nan -nan -nan -nan -nan -nan -nan
+Original L: 3119 D: 5719 W: 4385
+After L: 3082 D: 5802 W: 4339
+```
+
+You now should have the same number of `.gz` files in the output directory, rescored. Enjoy.
+
+## Notes
+
+- I haven't been able to get it to work with t60 data, only t40. Rescorer dumps core on t60 files.
+
