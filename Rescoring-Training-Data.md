@@ -104,4 +104,5 @@ You now should have the same number of `.gz` files in the output directory, resc
 
 - I haven't been able to get it to work with t60 data, only t40. Rescorer dumps core on t60 files.
 - Apparently it may have been corrupt data rather than something specific to t60.
+- Doh!! It was the presence of the LICENSE file in t60 data dirs, which rescorer tried to process.
 
