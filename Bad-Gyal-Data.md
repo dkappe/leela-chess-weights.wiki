@@ -20,3 +20,7 @@ More info as I have time.
 ## Other Data
 
 CCRL can be found [here](https://blog.lczero.org/2018/09/a-standard-dataset.html). Regular leela can be found [here](http://data.lczero.org/files/).
+
+## Converting PGN
+
+You can use [this tool](https://github.com/DanielUranga/trainingdata-tool) to convert pgn's to training data.
