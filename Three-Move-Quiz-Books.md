@@ -17,6 +17,7 @@ Here is an example position:
 White to move. Rank your top three moves. Solution on next page.
 
 (page break here)
+-----
 
 If your top move choice matches Fat Fritz's, give yourself 3 points. If one of your other two
     choices matches, give yourself 1 point. Otherwise no points.
