@@ -1,5 +1,6 @@
 # Three Move Quiz
 
+_The PDF books can be found [here](https://github.com/dkappe/leela-chess-weights/releases/tag/3move-quiz)._
 The basic idea of this quiz game is to guess the best move. The wrinkle is that you pick
 three moves and rank them. If your top move is the one selected by Fat Fritz, you get 3 points, if its
 one of your other two moves, you get 1 point. If none of your moves match the recommended one, you get 0 points.
