@@ -18,6 +18,9 @@ White to move. Rank your top three moves. Solution on next page.
 
 (page break here)
 
+If your top move choice matches Fat Fritz's, give yourself 3 points. If one of your other two
+    choices matches, give yourself 1 point. Otherwise no points.
+
 >
 >**Fat Fritz:** `37. Qxc3 Bxc3 38. Kg4 h6 39. g6 f6 (1.35)`
 >
