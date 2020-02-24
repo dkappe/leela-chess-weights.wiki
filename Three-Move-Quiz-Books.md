@@ -12,7 +12,7 @@ Here is an example position:
 ## Position 1
 **Joseph August Polak v Gerard Oskam, VAS-NRSV, 1940.02.11**
 
-![](boards/example.png)
+![](https://raw.githubusercontent.com/dkappe/leela-chess-weights/master/example.png)
 White to move. Rank your top three moves. Solution on next page.
 
 (page break here)
