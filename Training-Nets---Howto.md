@@ -1,0 +1,1 @@
+[Installing Tensorflow 2](https://medium.com/@cran2367/install-and-setup-tensorflow-2-0-2c4914b9a265)
