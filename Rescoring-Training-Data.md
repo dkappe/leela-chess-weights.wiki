@@ -106,3 +106,14 @@ You now should have the same number of `.gz` files in the output directory, resc
 - Apparently it may have been corrupt data rather than something specific to t60.
 - Doh!! It was the presence of the LICENSE file in t60 data dirs, which rescorer tried to process.
 
+## Scripting
+
+Here is a sample script for converting a directory of unrescored files to rescored files:
+
+```
+ #!/bin/bash
+
+mkdir rescored-$1
+/home/dkappe/data/chess/bin/rescorer rescore --syzygy-paths=/home/dkappe/data/chess/egtb --threads=8 --input=$1 --output=rescored-$1
+
+```
