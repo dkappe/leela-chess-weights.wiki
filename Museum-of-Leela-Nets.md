@@ -5,5 +5,7 @@ My attempt to curate some important nets from Leela's history. If you have one I
 * [ID 598](https://github.com/dkappe/leela-chess-weights/releases/tag/598) - 192x15, a net very close to the end of the old mainline run.
 * [ID 9149](https://github.com/dkappe/leela-chess-weights/releases/tag/9149) - 64x6, a net close to the end of the T9 run.
 * [ID 11258](https://www.dropbox.com/s/r90bnl3iw8s08ht/11258.pb.gz?dl=0) - 256x20, a strong net near the end of the T10 run.
+* [ID 32930](https://www.dropbox.com/s/rv8fx4tvmrvboxk/weights_32930.pb.gz?dl=0) -256x20, one of the strongest late nets in the T30 run that was the runner up to Stockfish in TCEC Season 14.
+
 
 
