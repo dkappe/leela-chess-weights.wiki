@@ -21,6 +21,9 @@ More info as I have time.
 
 CCRL can be found [here](https://blog.lczero.org/2018/09/a-standard-dataset.html). Regular leela data can be found [here](http://data.lczero.org/files/).
 
+## PGN to Terminal
+
+One of the issues with human and recent engine games is that they end too early, through resignation or agreed upon draws. You can end up with a net that doesn’t play well with an extra queen or gets lost in the endgame. To that end, I’ve taken all the kingbase 2300+ games and the ccrl and cegt files and played them to terminal with sf10 100k nodes with 6 man TB. You can find them [here](https://www.dropbox.com/sh/1ja6p2zno0wenia/AADIrxeVnKUVMXxKkIhH0K4aa?dl=0)
 ## Converting PGN
 
 You can use [this tool](https://github.com/DanielUranga/trainingdata-tool) to convert pgn's to training data.
