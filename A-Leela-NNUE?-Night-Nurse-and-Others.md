@@ -22,3 +22,11 @@ ply 51
 result 0
 e
 ```
+
+Initially you train the net (or, rather, the qsearch of the net) on the score target based on the inputs of the board represented by the fen. Later, on higher quality data, you do start mixing in some of the game result.
+
+## Using the tools for other engines
+
+Nothing says you have to use Stockfish to generate this data. This text format above can be imported back into binary training data and used for training an NNUE. I first wrote some python scripts to generate the text records from an arbitrary UCI engine. I have built NNUE distilled from Toga II 4.0, Ice and Komodo 14, all at depth 8.
+
+I happened to have very many pgn’s from 800 node test matches I ran while developing the aforementioned Bad Gyal. I wrote another python script to extract training data from these pgn’s and ended up with 180m or so positions. That and the uci scripts is what I use to generate data for Night Nurse.
