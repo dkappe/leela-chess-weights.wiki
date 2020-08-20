@@ -6,3 +6,6 @@ But before we get into exactly how Night Nurse was developed, maybe a little bit
 
 ## What’s an NNUE?
 
+Without getting too far into the technical details of NNUE, the acronym stands for “Efficiently Updateable Neural Network.” It’s essentially a shallow, fully connected net with the neat trick that between positions only a small number of inputs change and a limited part of the net needs to be recomputed. As a result, it can run efficiently on a CPU and doesn’t require a GPU to run.
+
+This network takes chess board features and produces an evaluation which is used instead of a hand crafted Evaluation. Depending on the size of the net, it will run at 50%-80% of the speed of a hand crafted eval.
