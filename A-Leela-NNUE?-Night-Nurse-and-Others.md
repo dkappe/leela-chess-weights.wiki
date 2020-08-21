@@ -31,6 +31,10 @@ Nothing says you have to use Stockfish to generate this data. This text format a
 
 I happened to have very many pgn’s from 800 node test matches I ran while developing the aforementioned Bad Gyal. I wrote another python script to extract training data from these pgn’s and ended up with 180m or so positions. That and the uci scripts is what I use to generate data for Night Nurse.
 
+## Spinning straw into gold
+
+Bad Gyal and Night Nurse are both strong. But where does that strength come from? If you look at Bad Gyal training data —- great unwashed lichess games blended 50/50 with shallow sf10 eval and multipv policy —- it’s inexplicable where this strength comes from. It’s the power of the 128x10 resnet that turns horrible training data into a strong mcts/nn performer. The training data that Bad Gyal feeds to Night Nurse is already quite good.
+
 ## Where to get the nets
 
 They can all be found, free of charge, on my [Patreon](https://www.patreon.com/badgyal) site.
