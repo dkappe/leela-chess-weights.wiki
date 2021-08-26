@@ -19,5 +19,5 @@ Our opponent is the reasonably strong SF10, and our technique for increasing the
 
 Do we see the slow searchers like SF14 falling off a cliff? No. Quite the contrary. It is the NPS champ, SF11, that falls off more steeply. Even SF12 hangs around the 0 point.
 
-Now this is not a definitive test. A stronger, faster NNUE engine might rough up SF14 or the even bigger nets coming down the pike. If you know of such an engine, point it my way.
+Now this is not a definitive test. One could extend the test further past 5x, though I don’t have the patience. A stronger, faster NNUE engine might rough up SF14 or the even bigger nets coming down the pike. If you know of such an engine, point it my way.
 
