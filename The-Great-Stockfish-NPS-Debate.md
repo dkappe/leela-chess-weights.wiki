@@ -16,3 +16,8 @@ If the newer Stockfish versions are made vulnerable by their lower NPS, then we 
 Our opponent is the reasonably strong SF10, and our technique for increasing the NPS is to give SF10 more time. We start at 10”+0.1”, then go to 2x, 3x and so on. We use one of Stefan Pohl’s anti draw opening suites  to accentuate the rating difference and run until we have single digit error bars. You can see the results below:
 
 ![SF time trial](https://raw.githubusercontent.com/dkappe/leela-chess-weights/master/06C7DEA9-46AD-40F7-A5A0-8822F265B1F4.jpeg)
+
+Do we see the slow searchers like SF14 falling off a cliff? No. Quite the contrary. It is the NPS champ, SF11, that falls off more steeply. Even SF12 hangs around the 0 point.
+
+Now this is not a definitive test. A stronger, faster NNUE engine might rough up SF14 or the even bigger nets coming down the pike. If you know of such an engine, point it my way.
+
