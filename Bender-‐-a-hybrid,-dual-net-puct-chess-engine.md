@@ -1,3 +1,5 @@
+**Note:** the code is handwritten. Local AI (first qwen3.6-35B-A3B now Inkling 2 Mini) is used for code reviews.
+
 # bender
 
 **bender** is a closed-source UCI chess engine for the CPU, written in C. It is a
